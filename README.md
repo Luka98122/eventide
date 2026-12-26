@@ -8,7 +8,9 @@ An ember falls into a night ocean, drifts through a drowned cathedral and a gold
 
 ## Watch
 
-Download `eventide.html`, open it in a browser with WebGL 2 (tested in Chrome), wait a few seconds for it to load, then click.
+**[Watch it in your browser](https://luka98122.github.io/eventide/)**. Wait a few seconds for it to load, then click. It needs WebGL 2 and a decent GPU (tested in Chrome).
+
+Or download `eventide.html` and open it locally.
 
 | Key | Action |
 |---|---|
@@ -22,9 +24,10 @@ Download `eventide.html`, open it in a browser with WebGL 2 (tested in Chrome), 
 node build.mjs
 ```
 
-Needs only Node. It writes two files:
+Needs only Node. It writes:
 
 - `eventide.html`: minified and deflated, unpacks itself in the browser
+- `index.html`: a copy of `eventide.html`, for GitHub Pages
 - `eventide-source.html`: the same intro, uncompressed and readable
 
 ## Source

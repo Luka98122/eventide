@@ -12,7 +12,7 @@ for(let i=0;i<20;i++){const c=code.replace('@BYTES@',n.toLocaleString('en-US'));
  const z=zlib.deflateRawSync(Buffer.from('(()=>{'+c+'})()'),{level:9}).toString('base64');
  out=head+`(async()=>{const s=document.createElement('script');s.textContent=await new Response(new Blob([Uint8Array.from(atob("${z}"),c=>c.charCodeAt())]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text();document.body.append(s)})()</script></body></html>`;
  const m=Buffer.byteLength(out);if(m==n)break;n=m}
-fs.writeFileSync('eventide.html',out);
+fs.writeFileSync('eventide.html',out);fs.writeFileSync('index.html',out); // same file, served by GitHub Pages
 console.log('packed',Buffer.byteLength(out),'of 65536; label',n,'; unpacked',code.length);
 // readable twin: same code, no compression
 let m=0,page;for(let i=0;i<20;i++){let c='const S={'+Object.keys(S).map(k=>k+':String.raw`'+rd(k+'.glsl').trimEnd()+'`').join(',\n')+'};\n'+rd('music.js')+rd('main.js');
