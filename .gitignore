@@ -1,0 +1,4 @@
+.claude/
+shots/
+server.mjs
+.DS_Store
